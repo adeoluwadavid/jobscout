@@ -1,15 +1,64 @@
 {
-  "last_updated": "2026-11-30T20:38:42.562675+00:00",
+  "last_updated": "2026-12-07T21:11:15.845126+00:00",
   "run_status": "completed",
-  "total_jobs": 4,
-  "new_this_run": 4,
+  "total_jobs": 3,
+  "new_this_run": 1,
   "jobs": [
+    {
+      "id": "remotive-2091165",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "description": "We\u2019re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence\u2019s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You\u2019ll work closely with and report to our Senior AI & Design Lead to turn product...",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "salary": "$3.5k\u2013$5k/month",
+      "tags": [
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack",
+        "javascript",
+        "react",
+        "security",
+        "UI/UX",
+        "AI/ML",
+        "automation",
+        "documentation",
+        "healthcare",
+        "Typescript",
+        "web applications",
+        "SOLID",
+        "JSON",
+        "serverless",
+        "next.js",
+        "github",
+        "REST",
+        "mental health",
+        "BaaS",
+        "datadog"
+      ],
+      "source": "Remotive",
+      "posted_date": "2026-11-29",
+      "match_score": 80,
+      "match_reasons": [
+        "Strong tech stack overlap with technologies like AWS, JavaScript, React, and TypeScript.",
+        "Role is fully remote, aligning with candidate's location requirements.",
+        "Relevant experience with backend and cloud technologies, matching the job description."
+      ],
+      "should_apply": true,
+      "is_new": true,
+      "found_date": "2026-12-07"
+    },
     {
       "id": "remotive-2091136",
       "title": "Senior React Full-stack Developer",
       "company": "Lemon.io",
-      "location": "Remote (LATAM, Europe, USA, Canada, APAC)",
-      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now.",
+      "location": "LATAM, Europe, USA, Canada, APAC",
+      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We\u2019ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.",
       "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
       "salary": "Not disclosed",
       "tags": [
@@ -37,7 +86,6 @@
         "shopify",
         "swift",
         "UI/UX",
-        "wordpress",
         "blockchain",
         "AI/ML",
         "automation",
@@ -62,22 +110,22 @@
       ],
       "source": "Remotive",
       "posted_date": "2026-11-10",
-      "match_score": 90,
+      "match_score": 77,
       "match_reasons": [
-        "Tech stack overlap with React, Node.js, Java, GCP, and more aligns well with David's skills.",
-        "Role is fully remote with no location restriction.",
-        "David has extensive experience as a full-stack engineer, matching the role requirements."
+        "Extensive experience with React and Full-stack technologies including JavaScript and next.js.",
+        "The role offers remote work compatible with candidate's location.",
+        "Comprehensive backend skills align well with position's requirements."
       ],
       "should_apply": true,
-      "is_new": true,
-      "found_date": "2026-11-30"
+      "is_new": false,
+      "found_date": "2026-12-07"
     },
     {
       "id": "remotive-2091137",
       "title": "Senior Data Engineer",
       "company": "Lemon.io",
-      "location": "Remote (LATAM, Europe, USA, Canada, APAC)",
-      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now.",
+      "location": "LATAM, Europe, USA, Canada, APAC",
+      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We\u2019ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.",
       "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
       "salary": "Not disclosed",
       "tags": [
@@ -106,7 +154,6 @@
         "sql",
         "swift",
         "UI/UX",
-        "wordpress",
         "blockchain",
         "AI/ML",
         "automation",
@@ -116,7 +163,6 @@
         "unity",
         "electron",
         "spring",
-        "data analysis",
         "laravel",
         "Ethereum",
         "graphic design",
@@ -124,7 +170,6 @@
         "angular ",
         "GCP",
         "firebase",
-        "Snowflake",
         "Site Reliability",
         "Symfony",
         "next.js",
@@ -133,84 +178,15 @@
       ],
       "source": "Remotive",
       "posted_date": "2026-11-11",
-      "match_score": 85,
+      "match_score": 72,
       "match_reasons": [
-        "Strong tech stack overlap with Java, Python, AWS, and GCP.",
-        "Fully remote position accessible from Nigeria.",
-        "Experience level required matches David's seniority."
+        "Proficiency in AWS, GCP, and Node.js aligns with job requirements.",
+        "Remote work is suitable for the candidate's location flexibility.",
+        "Experience in multiple programming languages relevant to the job."
       ],
       "should_apply": true,
-      "is_new": true,
-      "found_date": "2026-11-30"
-    },
-    {
-      "id": "jobicy-149551",
-      "title": "Performance Engineer - Open Source",
-      "company": "Canonical",
-      "location": "Remote (Anywhere)",
-      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets.",
-      "url": "https://jobicy.com/jobs/149551-performance-engineer-open-source",
-      "salary": "Not disclosed",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Jobicy",
-      "posted_date": "2026-11-25",
-      "match_score": 75,
-      "match_reasons": [
-        "Position is remote with no location restriction.",
-        "Open source software aligns with David's interest in innovative software solutions.",
-        "David's extensive software engineering background is highly relevant."
-      ],
-      "should_apply": true,
-      "is_new": true,
-      "found_date": "2026-11-30"
-    },
-    {
-      "id": "remotive-2069746",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "location": "Remote (USA, Canada, USA timezones)",
-      "description": "Mitre Media is...",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "salary": "$170k - $200k",
-      "tags": [
-        "api",
-        "CSS",
-        "docker",
-        "elasticsearch",
-        "fullstack",
-        "html",
-        "javascript",
-        "kubernetes",
-        "postgresql",
-        "react",
-        "ror",
-        "ruby/rails",
-        "AI/ML",
-        "CAD",
-        "advertising",
-        "Redis",
-        "ES6",
-        "web applications",
-        "MySQL",
-        "NLP",
-        "fintech",
-        "Micro services",
-        "github",
-        "system architecture"
-      ],
-      "source": "Remotive",
-      "posted_date": "2026-11-14",
-      "match_score": 70,
-      "match_reasons": [
-        "Strong tech stack alignment with React, JavaScript, Kubernetes, and PostgreSQL.",
-        "Role is mostly remote but prefers certain time zones.",
-        "David's experience in full-stack and microservices is relevant."
-      ],
-      "should_apply": true,
-      "is_new": true,
-      "found_date": "2026-11-30"
+      "is_new": false,
+      "found_date": "2026-12-07"
     }
   ]
 }
