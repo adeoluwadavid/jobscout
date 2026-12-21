@@ -1,32 +1,9 @@
 {
-  "last_updated": "2026-12-15T04:14:53.131469+00:00",
+  "last_updated": "2026-12-21T17:24:20.970838+00:00",
   "run_status": "completed",
-  "total_jobs": 3,
-  "new_this_run": 2,
+  "total_jobs": 2,
+  "new_this_run": 1,
   "jobs": [
-    {
-      "id": "jobicy-168984",
-      "title": "Backend (Java) Engineer - 1 Year Contract (Fully Remote)",
-      "company": "Binance",
-      "location": "Brazil",
-      "description": "Binance is a leading global blockchain ecosystem behind the world\u2019s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and...",
-      "url": "https://jobicy.com/jobs/168984-backend-java-engineer-1-year-contract-fully-remote",
-      "salary": "Not disclosed",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Jobicy",
-      "posted_date": "2026-12-14",
-      "match_score": 90,
-      "match_reasons": [
-        "Direct overlap with the use of Java for backend roles, fully matching expertise.",
-        "Fully remote position aligns perfectly with the candidate's location requirement.",
-        "The role focuses on backend engineering, directly suiting their primary expertise."
-      ],
-      "should_apply": true,
-      "is_new": true,
-      "found_date": "2026-12-15"
-    },
     {
       "id": "remotive-2091165",
       "title": "Full-Stack Developer",
@@ -52,7 +29,7 @@
         "automation",
         "documentation",
         "healthcare",
-        "Typescript ",
+        "Typescript",
         "web applications",
         "SOLID",
         "JSON",
@@ -66,61 +43,38 @@
       ],
       "source": "Remotive",
       "posted_date": "2026-11-29",
-      "match_score": 85,
+      "match_score": 80,
       "match_reasons": [
-        "Strong overlap in tech stack with JavaScript, TypeScript, React, AWS, and Docker.",
-        "Fully remote role with no location restrictions fits the candidate's requirement.",
-        "Role as a Full-Stack Developer aligns well with their full-stack background and recent achievements."
+        "Strong tech stack match including AWS, Docker, React, TypeScript, and Next.js.",
+        "Fully remote position accommodates candidate's need for remote work from Nigeria.",
+        "The role's focus on healthcare and cloud builds on candidate's experience in SaaS healthcare solutions."
       ],
       "should_apply": true,
       "is_new": false,
-      "found_date": "2026-12-15"
+      "found_date": "2026-12-21"
     },
     {
-      "id": "remotive-2069746",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "location": "USA, Canada, USA timezones",
-      "description": "About Mitre Media Mitre Media is...",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "salary": "$170k - $200k",
+      "id": "jobicy-163548",
+      "title": "Senior Back End Engineer",
+      "company": "Horizon3.ai",
+      "location": "USA",
+      "description": "Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments.",
+      "url": "https://jobicy.com/jobs/163548-senior-back-end-engineer-2",
+      "salary": "Not disclosed",
       "tags": [
-        "api",
-        "CSS",
-        "docker",
-        "elasticsearch",
-        "fullstack",
-        "html",
-        "javascript",
-        "kubernetes",
-        "postgresql",
-        "react",
-        "ror",
-        "ruby/rails",
-        "AI/ML",
-        "CAD",
-        "advertising",
-        "Redis",
-        "ES6",
-        "web applications",
-        "MySQL",
-        "NLP",
-        "fintech",
-        "Micro services",
-        "github",
-        "system architecture"
+        "Software Engineering"
       ],
-      "source": "Remotive",
-      "posted_date": "2026-11-14",
+      "source": "Jobicy",
+      "posted_date": "2026-12-21",
       "match_score": 65,
       "match_reasons": [
-        "Significant overlap in tech stack with JavaScript, PostgreSQL, Docker, Kubernetes, and Microservices.",
-        "Preference for USA timezones might limit remote accessibility points.",
-        "Leading a team is consistent with the candidate's experience as a Senior Software Engineer."
+        "Role matches candidate's backend engineering expertise.",
+        "Position leverages experience with cloud and hybrid environments.",
+        "Remote role, but potential timezone preference might affect fit."
       ],
       "should_apply": true,
       "is_new": true,
-      "found_date": "2026-12-15"
+      "found_date": "2026-12-21"
     }
   ]
 }
