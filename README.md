@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36864397/README.md)
 # JobScout
 
 **An AI agent team that finds remote backend engineering jobs, scores each one against my CV, and publishes the best matches to a web dashboard every week, automatically.**
