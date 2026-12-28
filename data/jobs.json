@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-21T17:24:20.970838+00:00",
+  "last_updated": "2026-12-28T18:19:32.660311+00:00",
   "run_status": "completed",
-  "total_jobs": 2,
-  "new_this_run": 1,
+  "total_jobs": 1,
+  "new_this_run": 0,
   "jobs": [
     {
       "id": "remotive-2091165",
       "title": "Full-Stack Developer",
       "company": "Fluence International, Inc.",
       "location": "Worldwide",
-      "description": "We\u2019re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence\u2019s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You\u2019ll work closely with and report to our Senior AI & Design Lead to turn product...",
+      "description": "We\u2019re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence\u2019s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You\u2019ll work closely with and report to our Senior AI & Design Lead to turn product ideas into reality.",
       "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
       "salary": "$3.5k\u2013$5k/month",
       "tags": [
@@ -29,7 +29,7 @@
         "automation",
         "documentation",
         "healthcare",
-        "Typescript",
+        "Typescript ",
         "web applications",
         "SOLID",
         "JSON",
@@ -45,36 +45,13 @@
       "posted_date": "2026-11-29",
       "match_score": 80,
       "match_reasons": [
-        "Strong tech stack match including AWS, Docker, React, TypeScript, and Next.js.",
-        "Fully remote position accommodates candidate's need for remote work from Nigeria.",
-        "The role's focus on healthcare and cloud builds on candidate's experience in SaaS healthcare solutions."
+        "Strong tech stack overlap with experience in JavaScript, TypeScript, React, Next.js, and AWS.",
+        "Senior Software Engineer matches the seniority level requirement for full-stack responsibilities.",
+        "Role is fully remote with no location restrictions, perfectly fitting the candidate's need for remote accessibility."
       ],
       "should_apply": true,
       "is_new": false,
-      "found_date": "2026-12-21"
-    },
-    {
-      "id": "jobicy-163548",
-      "title": "Senior Back End Engineer",
-      "company": "Horizon3.ai",
-      "location": "USA",
-      "description": "Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomous pentests and other key assessment operations that scale across the largest internal, external, cloud, and hybrid cloud environments.",
-      "url": "https://jobicy.com/jobs/163548-senior-back-end-engineer-2",
-      "salary": "Not disclosed",
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Jobicy",
-      "posted_date": "2026-12-21",
-      "match_score": 65,
-      "match_reasons": [
-        "Role matches candidate's backend engineering expertise.",
-        "Position leverages experience with cloud and hybrid environments.",
-        "Remote role, but potential timezone preference might affect fit."
-      ],
-      "should_apply": true,
-      "is_new": true,
-      "found_date": "2026-12-21"
+      "found_date": "2026-12-28"
     }
   ]
 }
